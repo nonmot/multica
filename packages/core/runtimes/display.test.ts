@@ -128,6 +128,8 @@ describe("runtimeDisplayLabel", () => {
         provider: "zcode",
       }),
     ).toBe("box (ZCode)");
+    expect(
+      runtimeDisplayLabel({
         name: "IBM Bob (host)",
         custom_name: "box",
         provider: "bob",
